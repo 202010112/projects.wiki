@@ -10,17 +10,21 @@
 ### 개발 환경 - 기술  스택  및 간단한 소개
 
 **프론트엔드**
+
 React.js: 컴포넌트 기반 UI 프레임워크. 효율적인 렌더링과 동적인 사용자 인터페이스 구현에 사용.
 CSS/SCSS: 사용자 인터페이스 디자인. SCSS는 보다 구조적인 디자인을 작업할 때 사용.
 
 **백엔드**
+
 Node.js: 서버 처리에 사용.
 Express.js: Node.js를 기반으로 한 프레임워크로, 백업 용도로 사용.
 
 **데이터베이스**
+
 MongoDB: 사용자 선호도, 검색 기록 등을 저장.
 
 **API**
+
 Google Books API: 책 정보 API
 The Movie Database (TMDB) API: 영화 정보 API
 
